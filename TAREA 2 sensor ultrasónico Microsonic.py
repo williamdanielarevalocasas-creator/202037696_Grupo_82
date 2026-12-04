@@ -1,11 +1,13 @@
 import time
 
 # Inicialización de variables (ajusta los valores según tu prueba)
-monitoreo = True
+MAX_CICLOS = 10
 nivel = 50  
+ciclo = 0
 
-while monitoreo:
-    print(f"Nivel actual: {nivel}%")
+while ciclo < MAX_CICLOS:
+    ciclo += 1
+    print(f": [Ciclo {ciclo}/{MAX_CICLOS}]{nivel}%")
     
     if nivel <= 0 or nivel >= 100:
         print("ERROR: Falla de lectura del sensor")
@@ -21,3 +23,4 @@ while monitoreo:
         nivel -= 4
         
     time.sleep(1)  # Pausa de 1 segundo para leer los mensajes con claridad
+    print("Monitoreo finalizado.")
