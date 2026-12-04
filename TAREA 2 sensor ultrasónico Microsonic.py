@@ -7,7 +7,7 @@ ciclo = 0
 
 while ciclo < MAX_CICLOS:
     ciclo += 1
-    print(f": [Ciclo {ciclo}/{MAX_CICLOS}]{nivel}%")
+    print(f": [Ciclo {ciclo}/{MAX_CICLOS}] Nivel actual: {nivel}%")
     
     if nivel <= 0 or nivel >= 100:
         print("ERROR: Falla de lectura del sensor")
