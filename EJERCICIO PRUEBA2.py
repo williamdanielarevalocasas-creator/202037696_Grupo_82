@@ -11,7 +11,7 @@ for ciclo in range(50):
     # 1. Control de Turbulencia Sostenida (> 25 L/min)
     if caudal > 25:
         turbulencia_sostenida += 1
-        print(f"Alerta: Turbulencia detectada ({turbulencia_sostenida}/3)") # Opcional: para rastrear los intentos
+        print(f"Alerta: Turbulencia detectada ({turbulencia_sostenida}/3)") 
         if turbulencia_sostenida >= 3:  # Umbral de persistencia para "sostenida"
             print("VALIDACIÓN: Lote descartado por turbulencia destructiva")
             lote_descartado = True
