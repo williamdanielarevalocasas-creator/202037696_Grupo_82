@@ -23,4 +23,5 @@ while ciclo < MAX_CICLOS:
         nivel -= 4
         
     time.sleep(1)  # Pausa de 1 segundo para leer los mensajes con claridad
-    print("Monitoreo finalizado.")
+    
+print("Monitoreo finalizado.")
