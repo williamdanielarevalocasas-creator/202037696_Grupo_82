@@ -1,4 +1,4 @@
-# Escenario 4 - ejercicio Control de Flujo en Destiladora de Bioetanol (Flujómetro Electromagnético)
+""" Escenario 4 - ejercicio Control de Flujo en Destiladora."""
 # Juan sebastian Tenza Campos
 # Definicion de variables
 caudal = 15.0  # Caudal inicial en L/min
