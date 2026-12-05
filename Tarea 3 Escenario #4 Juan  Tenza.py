@@ -3,12 +3,12 @@ power_sdm = {
     "0x00": {
         "phase": "L1",
         "data_format": "Float32",
-        "alarm_threshold": 250
+        "alarm_threshold": 250,
     },
     "0x06": {
         "phase": "L1",
         "data_format": "Float32",
-        "alarm_threshold": 100
+        "alarm_threshold": 100,
     },
     "0x46": {
         "phase": "System",
