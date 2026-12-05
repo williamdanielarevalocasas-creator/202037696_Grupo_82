@@ -16,3 +16,10 @@ power_sdm = {
         "alarm_threshold": 52.0
     }
 }
+if __name__ == "__main__ ":
+    print("== Analizador de Redes Eastron SDM630 - Juan Sebastian Tenza C==")
+    for registro, info in power_sdm.items():
+        print(
+            f"Registro {registro} | Fase: {info['phase']} | "
+            f"Formato: {info['data_format']} | Umbral de alarma: {info['alarm_threshold']}"
+        )
