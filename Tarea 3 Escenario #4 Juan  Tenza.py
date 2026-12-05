@@ -13,8 +13,8 @@ power_sdm = {
     "0x46": {
         "phase": "System",
         "data_format": "Float32",
-        "alarm_threshold": 52.0
-    }
+        "alarm_threshold": 52.0,
+    },
 }
 if __name__ == "__main__ ":
     print("== Analizador de Redes Eastron SDM630 - Juan Sebastian Tenza C==")
